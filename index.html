@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoydaShop — original telefonlar, AirPods va noutbuklar</title>
+  <meta name="claude:search" content="Gadjetlar internet-do'koni demosi: telefonlar, quloqchinlar, noutbuklar va soatlar katalogi. Xaridor mahsulotni ko'radi, savatga qo'shadi, buyurtma beradi va sharh qoldiradi. To'q binafsha-pushti gradientli bosh qism, rangli mahsulot kartochkalari. Onlayn do'kon, e-commerce sayt.">
+  <meta name="description" content="FoydaShop: original telefonlar, quloqchinlar va noutbuklar. Toshkent bo'ylab tez yetkazib berish.">
+  <meta name="theme-color" content="#0d0b1f">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a href="#" class="logo">Foyda<b>Shop</b></a>
+    <div class="search">
+      <i data-ico="search"></i>
+      <input id="search" type="search" data-i18n-ph="search" placeholder="Mahsulot qidirish...">
+    </div>
+    <div class="lang"><button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button></div>
+    <button class="cart-btn" id="cartBtn" aria-label="Savatcha"><i data-ico="bag"></i><b id="cartCount">0</b></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+  <div class="wrap hero-in">
+    <div class="hero-text reveal">
+      <span class="pill" data-i18n="heroE">Faqat original mahsulotlar</span>
+      <h1 data-i18n="heroT">Sevimli gadjetingiz — <span class="grad">bir bosishda</span></h1>
+      <p data-i18n="heroP">Telefonlar, quloqchinlar va noutbuklar. Buyurtma bering — Toshkent bo'ylab shu kuni yetkazamiz.</p>
+      <a href="#catalog" class="btn primary lg"><span data-i18n="heroB1">Xarid qilish</span> <i data-ico="arrow"></i></a>
+    </div>
+    <div class="hero-card reveal" id="feature"></div>
+  </div>
+</section>
+
+<main class="wrap" id="catalog">
+  <div class="cats" id="cats"></div>
+  <div class="toolbar">
+    <h2 id="catTitle"></h2>
+    <select id="sortSel" aria-label="Saralash">
+      <option value="pop" data-i18n="sPop">Ommabop</option>
+      <option value="asc" data-i18n="sAsc">Avval arzonlari</option>
+      <option value="desc" data-i18n="sDesc">Avval qimmatlari</option>
+      <option value="rate" data-i18n="sRate">Reyting bo'yicha</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden data-i18n="empty">Hech narsa topilmadi</p>
+</main>
+
+<section class="reviews-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 data-i18n="revT">Xaridorlar fikri</h2>
+      <p class="muted" data-i18n="revP">Mahsulotni olgan mijozlarimiz nima deydi</p>
+    </div>
+    <div class="rev-strip" id="revStrip"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div><div class="logo light">Foyda<b>Shop</b></div><p class="muted" id="fAddr"></p></div>
+    <div id="fContacts"></div>
+    <div><a href="admin.html" class="muted small">Admin panel</a></div>
+  </div>
+</footer>
+
+<a class="tg-float" id="tgFloat" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><i data-ico="send"></i></a>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="modal" id="modal"></div>
+</div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3 data-i18n="cart">Savatcha</h3><button class="x" id="drawerClose" aria-label="Yopish">✕</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+<div class="shade" id="shade" hidden></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
